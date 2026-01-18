@@ -1,0 +1,41 @@
+.hero-search {
+  width: 80%;
+  max-width: 1100px;
+  background: white;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  padding: 18px 22px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.hero-search input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 18px;
+}
+
+.search-icon {
+  font-size: 20px;
+  margin-right: 12px;
+  color: red;
+}
+
+.arrow-btn {
+  background: transparent;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* BLINK EFFECT */
+.blink::placeholder {
+  animation: blink 1s step-start infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}

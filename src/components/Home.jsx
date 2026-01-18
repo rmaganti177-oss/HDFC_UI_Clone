@@ -1,6 +1,5 @@
 import React from 'react'
 import './Hero.css'
-
 const Hero = () => {
   return (
     <section className="hero">
@@ -17,6 +16,8 @@ const Hero = () => {
           <button className="secondary">NetBanking →</button>
         </div>
       </div>
+
+      
     </section>
   );
 };

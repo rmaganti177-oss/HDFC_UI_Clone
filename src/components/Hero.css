@@ -1,9 +1,7 @@
 .hero {
   height: 90vh;
-  background-image: url("https://images.pexels.com/photos/15638352/pexels-photo-15638352.jpeg?cs=srgb&dl=pexels-theshantanukr-15638352.jpg&fm=jpg");
-  background-size: contain;
-  background-color: #000;
-    background-repeat: no-repeat;     
+  background-image: url("./hero.png");
+  background-size:contain;
   background-position: center;
   position: relative;
 }
@@ -55,3 +53,39 @@
   padding: 12px 20px;
   border-radius: 8px;
 }
+
+.hero-search {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  max-width: 1100px;
+  background: white;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  padding: 18px 22px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.hero-search input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 18px;
+}
+
+.search-icon {
+  font-size: 20px;
+  margin-right: 12px;
+  color: red;
+}
+
+.arrow-btn {
+  background: transparent;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
