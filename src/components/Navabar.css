@@ -1,0 +1,60 @@
+/* NAVBAR CONTAINER */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #004b8d;
+  padding: 10px 24px;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+/* LEFT */
+.nav-left {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 35px;
+}
+
+/* CENTER */
+
+
+.nav-center {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 14px;
+}
+
+
+/* RIGHT */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.nav-right a {
+  cursor: pointer;
+}
+
+.icon {
+  font-size: 16px;
+}
+
+/* LOGIN BUTTON */
+.login-btn {
+  background-color: #e31837;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
